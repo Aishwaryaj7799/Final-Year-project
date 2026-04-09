@@ -1,7 +1,7 @@
 
 # 🚨 Alert Fatigue Reduction using Machine Learning + Reinforcement Learning
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RISHI-789/A/blob/main/alert_fatigue.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Aishwaryaj7799/A/blob/main/Final-Year-project/alert_fatigue.ipynb)
 
 ![Python](https://img.shields.io/badge/Python-3.10-blue?logo=python)
 ![ML](https://img.shields.io/badge/Machine%20Learning-Ensemble-green)
